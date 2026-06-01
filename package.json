@@ -1,0 +1,28 @@
+{
+  "name": "supabase-rls-linter",
+  "version": "0.1.0",
+  "description": "A tiny CLI that catches risky Supabase RLS policies before they reach production.",
+  "type": "module",
+  "bin": {
+    "supabase-rls-linter": "./bin/supabase-rls-linter.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "supabase",
+    "rls",
+    "security",
+    "sql",
+    "linter"
+  ],
+  "license": "MIT"
+}
